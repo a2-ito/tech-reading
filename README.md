@@ -120,6 +120,6 @@ PR は自動マージしない。
 `validate` の通過を確認したうえで、内容を読んでから手動でマージする。
 
 `main` の ruleset で `validate-entries` を必須ステータスチェックに指定しているため、検証が通らない PR はマージできない。
-リポジトリ管理者は bypass actor に設定してあるため、`main` への直接 push は従来どおり可能。
+`main` への直接 push はできず、変更はすべて PR 経由で入れる。
 
 `validate` は PR のコードを実行するが、`contents: read` のみで書き込み権限を持たない。
